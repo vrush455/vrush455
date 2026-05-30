@@ -11,4 +11,4 @@ I'm a Computer Science undergrad at MIT ADT, specializing in AI/ML and Backend E
 * [**Campus AI FAQ Agent**](link): An intelligent virtual assistant for university students.
 * [**Credit Scoring Model**](link): A machine learning model predicting loan default probabilities.
 
-📫 **Let's connect:** [LinkedIn URL] | vrushalidhakane185@gmail.com
+📫 **Let's connect:** (https://www.linkedin.com/in/vrushali-dhakane-b0041b332/) | vrushalidhakane185@gmail.com
