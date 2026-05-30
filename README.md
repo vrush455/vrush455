@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Vrushali 👋
 
-<!--
-**vrush455/vrush455** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science undergrad at MIT ADT, specializing in AI/ML and Backend Engineering. I build tools that solve practical problems.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+* **Languages:** Python, Java, C++, JavaScript
+* **AI/Data:** Scikit-Learn, Pandas, Jupyter
+* **Tools:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects
+* [**Campus AI FAQ Agent**](link): An intelligent virtual assistant for university students.
+* [**Credit Scoring Model**](link): A machine learning model predicting loan default probabilities.
+
+📫 **Let's connect:** [LinkedIn URL] | vrushalidhakane185@gmail.com
